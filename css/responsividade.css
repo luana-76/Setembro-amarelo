@@ -1,0 +1,67 @@
+@media screen and (max-width: 1119px) {
+
+    /* Parte das frases */
+
+    .conteudo .frases section {
+        width: 100%;
+    }
+    /*Imagem da seção "Laço amarelo"*/
+    .imagemLaco img {
+        width: 46vw;
+    }
+
+    /*Video da seção de "Depoimentos reais*/
+    iframe{width: 50vw;}
+
+}
+@media screen and (max-width: 860px) {
+
+     /* seção de explicação do Laco */
+    .explicacaoLaco {
+        
+        gap: 20px;
+        width: 70%;
+    
+    }
+
+    .lacoAmarelo p {width: 100%;}
+
+}
+@media screen and (max-width: 707px) {
+
+
+    /* Caixas menores da segunda parte */
+    .introducao .segundaParte{
+
+        flex-direction: column;
+        gap: 20px;
+
+    }
+    .introducao .segundaParte section{
+
+        width: 80vw;
+
+    }
+
+
+}
+
+@media screen and (max-width: 675px) {
+
+    /* Parte das seções de "O que é setembro amarelo" */
+
+    .icones section{
+
+        width: 50vw;
+
+    }
+
+    .conteudo img{
+
+        width: 70%;
+
+    }
+    
+
+
+}
