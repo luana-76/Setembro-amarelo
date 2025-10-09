@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+
 body {
   font-family: "Ubuntu", sans-serif;
   background: url("../imagem/Laçoo-removebg-preview.png") no-repeat center, #fff;
@@ -168,6 +169,41 @@ h1, h2 {
 }
 .lista li:hover {
   background: #f3c21f40;
+}
+
+
+/* Galeria */
+.caixasGaleria{
+
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+.galeriaDeImagens{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.galeriaDeImagens .textoGaleria{
+
+
+  margin: 20px 0;
+  width: 50%;
+
+}
+
+.caixasGaleria div{
+
+  background: #817835;
+  padding: 20px;
+  width: 20%;
+  color: #fff;
+  border-radius: 25px;
+
 }
 
 /* DEPOIMENTO */
@@ -397,4 +433,3 @@ footer{
   opacity: 1;
   transform: translateX(0);
 }
-
